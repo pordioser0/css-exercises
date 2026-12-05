@@ -1,5 +1,11 @@
 body {
   font-family: 'Courier New', Courier, monospace;
+  /*my code*/
+  height: 500px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 img {
@@ -23,4 +29,17 @@ img {
   align-items: center;
   justify-content: center;
   background: #eee;
+}
+
+/*my code*/
+
+.plant {
+  width: 200px;
+}
+
+.plant-container {
+  margin-top: 32px;
+  display: flex;
+  justify-content: center;
+  gap: 52px;
 }
